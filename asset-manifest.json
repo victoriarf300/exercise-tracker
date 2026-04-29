@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/exercise-tracker/static/css/main.e6c13ad2.css",
+    "main.js": "/exercise-tracker/static/js/main.9c027961.js",
+    "index.html": "/exercise-tracker/index.html",
+    "main.e6c13ad2.css.map": "/exercise-tracker/static/css/main.e6c13ad2.css.map",
+    "main.9c027961.js.map": "/exercise-tracker/static/js/main.9c027961.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9c027961.js"
+  ]
+}
